@@ -1,0 +1,88 @@
+<!-- Built by @frenkiofficial — https://github.com/frenkiofficial -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brewja Cafe — Espresso, Chai, Matcha &amp; Smoothies in Kyle, Texas</title>
+  <meta name="description" content="Concept demo website for Brewja Cafe, a mobile coffee van in Kyle, TX: bilingual English/Spanish, menu, hours, directions, and order ahead.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="demo-banner" id="banner"></div>
+  <header class="site-header">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">B</span><span>Brewja <small>Cafe · Kyle, TX</small></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#menu" id="nav-menu"></a>
+      <a href="#visit" id="nav-visit"></a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Switch language">ES</button>
+      <a class="header-call" id="header-call" href="#"></a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div>
+        <p class="eyebrow" id="eyebrow"></p>
+        <h1 id="h1"></h1>
+        <p class="hero-text" id="hero-text"></p>
+        <div class="hero-actions">
+          <a class="button primary" id="order-link" href="#" target="_blank" rel="noopener"></a>
+          <a class="button ghost" href="#menu" id="see-menu"></a>
+          <a class="button ghost" id="directions-link" href="#" target="_blank" rel="noopener"></a>
+        </div>
+        <p class="open-status" id="open-status"></p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="van">
+          <div class="van-window"><span>OPEN</span></div>
+          <div class="van-body"><strong>BREWJA</strong><small>coffee &amp; refreshments</small></div>
+          <div class="wheel wheel-one"></div>
+          <div class="wheel wheel-two"></div>
+        </div>
+        <div class="cup cup-one"></div>
+        <div class="cup cup-two"></div>
+      </div>
+    </section>
+    <section class="perks" id="perks"></section>
+    <section class="section" id="menu">
+      <div class="section-head">
+        <p class="eyebrow" id="menu-eyebrow"></p>
+        <h2 id="menu-title"></h2>
+        <p id="menu-note"></p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter menu">
+        <button type="button" data-filter="all" class="active"></button>
+        <button type="button" data-filter="coffee"></button>
+        <button type="button" data-filter="matcha"></button>
+        <button type="button" data-filter="chai"></button>
+        <button type="button" data-filter="smoothies"></button>
+      </div>
+      <div class="menu-grid" id="menu-grid"></div>
+      <p class="menu-count" id="menu-count" aria-live="polite"></p>
+    </section>
+    <section class="section split" id="visit">
+      <div>
+        <p class="eyebrow" id="visit-eyebrow"></p>
+        <h2 id="visit-title"></h2>
+        <p id="address"></p>
+        <p><a id="phone-link" href="#"></a> · <a id="email-link" href="#"></a></p>
+        <p><a id="instagram-link" href="#" target="_blank" rel="noopener"></a></p>
+        <a class="button primary" id="maps-btn" href="#" target="_blank" rel="noopener"></a>
+      </div>
+      <div class="hours-card">
+        <h3 id="hours-title"></h3>
+        <ul id="hours-list"></ul>
+        <p class="hours-note" id="hours-note"></p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>Brewja Cafe · Kyle, Texas</p>
+    <p class="credit">Built by <a href="https://github.com/frenkiofficial" target="_blank" rel="noopener">@frenkiofficial</a></p>
+  </footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
